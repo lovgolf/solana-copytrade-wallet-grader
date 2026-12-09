@@ -1,4 +1,4 @@
-<!-- BANNER PLACEHOLDER: add assets/banner.png and replace this line with: ![banner](assets/banner.png) -->
+![banner](assets/banner.png)
 
 # solana-copytrade-wallet-grader
 
