@@ -1,0 +1,18 @@
+[project]
+name = "solana-copytrade-wallet-grader"
+version = "0.1.0"
+description = "Read-only grader for Solana copy-trade wallets: realized PnL, win rate and sample size, copy-delay test, fee drag, concentration"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+wallet-grader = "wallet_grader.cli:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["wallet_grader"]
