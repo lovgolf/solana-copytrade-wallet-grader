@@ -2,6 +2,8 @@
 
 # solana-copytrade-wallet-grader
 
+[![tests](https://github.com/lovgolf/solana-copytrade-wallet-grader/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/lovgolf/solana-copytrade-wallet-grader/actions/workflows/tests.yml) ![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 Before you copy a Solana wallet, find out whether copying it would actually have worked.
 
 Give it a wallet address. It reads that wallet's past swaps from public data and answers, in plain words:
